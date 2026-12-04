@@ -152,8 +152,10 @@ header{justify-content:space-between}.brand{text-decoration:none}.site-nav{displ
 .thermo-data { text-align: center; max-width: 680px; margin: 16px auto; padding: 14px 22px; background: #f0f5fb; border-left: 3px solid #163d68; line-height: 1.7; font-size: 17px; }
 .thermo-data p { margin: 5px 0; }
 .thermo-note, .diagram-note, .diagram-help { font-size: 14px; line-height: 1.6; color: #52657c; max-width: 820px; margin: 12px auto; text-align: center; }
-.molecule-reaction { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; }
-.molecule-reaction img { width: 180px; max-width: 100%; height: auto; }
+.molecule-reaction { display: flex; flex-wrap: nowrap; width: max-content; min-width: 100%; gap: 6px; align-items: center; justify-content: center; }
+.molecule-reaction img { width: 180px; max-width: none; flex: 0 0 180px; height: auto; }
+#th-content:has(.molecule-reaction) { overflow-x: auto; }
+.molecule-reaction:has(img:nth-of-type(5)) img { width: 140px; flex-basis: 140px; }
 .reaction-plus, .reaction-arrow { font-size: 28px; color: #163d68; }
 .thermo-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; border: 0; padding: 0; margin: 24px auto; }
 .thermo-options legend { text-align: center; font-weight: 650; margin: 0 auto 14px; }
@@ -185,7 +187,7 @@ header{justify-content:space-between}.brand{text-decoration:none}.site-nav{displ
 .diagram-feature:focus-visible .feature-hit { stroke: #1265c6; stroke-width: 2; }
 .diagram-feature:focus-visible .feature-line-hit { stroke: #1265c622; }
 .diagram-feature.selected .feature-label { font-weight: bold; fill: #1265c6; }
-@media(max-width:520px) { .thermo-app .game { padding: 18px 12px; } .molecule-reaction img { width: 130px; } .thermo-options { flex-direction: column; } .thermo-options label { justify-content: center; } .energy-diagram { min-width: 620px; } #th-content:has(.energy-diagram) { overflow-x: auto; } }
+@media(max-width:520px) { .thermo-app .game { padding: 18px 12px; } .molecule-reaction img, .molecule-reaction:has(img:nth-of-type(5)) img { width: 130px; flex-basis: 130px; } .thermo-options { flex-direction: column; } .thermo-options label { justify-content: center; } .energy-diagram { min-width: 620px; } #th-content:has(.energy-diagram) { overflow-x: auto; } }
 
 /* Worksheet-style energy profiles: a clean curve with no pre-drawn barriers. */
 .axis-head { fill: none; stroke: #52657c; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -253,15 +255,17 @@ header{justify-content:space-between}.brand{text-decoration:none}.site-nav{displ
 .product-answers .four-product-options label { padding: 10px 12px; }
 .product-answers .thermo-options legend { margin-bottom: 16px; }
 @media(max-width:620px) { .product-answers { max-width: 340px; gap: 28px; } }
+
+.reaction-coefficient { font-size: 24px; font-weight: 600; margin-right: -12px; flex-shrink: 0; }
 </style><style>/* One readable index size for HTML formulas and SVG molecular labels. */
 body sub,body sup{font-size:85%;line-height:0;position:relative;vertical-align:baseline;font-weight:inherit}
 body sub{bottom:-.22em}
 body sup{top:-.38em}
 body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body svg tspan[baseline-shift="sup"]{font-size:85%}
-</style></head><body class="practice-page"><a class="skip-link" href="#main-content">Skip to questions</a><main id="main-content"><header><a class="brand" href="index.html?v=301">Orgo 101</a><nav class="site-nav"><a href="curly.html?v=301">Curly Arrow</a><a href="naming.html?v=321">Compound Naming</a><a href="newman.html?v=301">Newman Projection</a><a href="chair.html?v=301">Chair Conformation</a><a href="chirality-practice.html?v=301">Stereochemistry</a><a class="active" href="thermodynamics.html?v=301">Thermodynamics and Kinetics</a><a href="mechanism.html?v=301">Mechanism 101</a><a href="substitution-elimination.html?v=354">Substitution and Elimination</a><a href="alkene-additions.html?v=332">Alkene Additions</a><a href="alkyne-chemistry.html">Alkyne Chemistry</a><a href="radicals.html">Radicals</a></nav></header>
+</style></head><body class="practice-page"><a class="skip-link" href="#main-content">Skip to questions</a><main id="main-content"><header><a class="brand" href="index.html?v=301">Orgo 101</a><nav class="site-nav"><a href="curly.html?v=301">Curly Arrow</a><a href="naming.html?v=321">Compound Naming</a><a href="newman.html?v=301">Newman Projection</a><a href="chair.html?v=301">Chair Conformation</a><a href="chirality-practice.html?v=301">Stereochemistry</a><a class="active" href="thermodynamics.html?v=301">Thermodynamics and Kinetics</a><a href="mechanism.html?v=301">Mechanism 101</a><a href="substitution-elimination.html?v=354">Substitution and Elimination</a><a href="alkene-additions.html?v=332">Alkene Additions</a><a href="alkyne-chemistry.html">Alkyne Chemistry</a><a href="radicals.html">Radicals</a><a href="alcohols.html">Alcohols</a></nav></header>
 <div class="heading"><h1>Thermodynamics and Kinetics</h1><p>Practise entropy and reaction diagrams.</p></div>
 <div class="thermo-app"><div class="mode-picker" role="group" aria-label="Question type"><button data-th-mode="entropy" aria-pressed="true">Reaction Entropy</button><button data-th-mode="diagrams" aria-pressed="false">Reaction Diagrams</button><button data-th-mode="products" aria-pressed="false">Kinetic and Thermodynamic Products</button></div>
 <div class="naming-levels" role="group" aria-label="Difficulty"><button data-th-level="easy" aria-pressed="true">Easy</button><button data-th-level="moderate" aria-pressed="false">Moderate</button><button data-th-level="hard" aria-pressed="false">Hard</button></div>
 <label class="question-picker" for="th-question">Choose a Question<select id="th-question"></select></label>
 <section class="game"><div class="top"><span id="th-count"></span><span id="th-score">Completed: 0 / 180</span></div><div class="track"><div id="th-progress"></div></div><p id="th-family" class="family"></p><h2 id="th-prompt"></h2><div id="th-content"></div><p id="th-note" class="thermo-note"></p><div id="th-controls"></div><div id="th-feedback" role="status" aria-live="polite"></div><div class="bottom naming-bottom"><button id="th-previous">Previous</button><button id="th-hint">Hint</button><button id="th-clear">Clear</button><button class="primary" id="th-check">Check Answer</button><button id="th-next">Next</button></div></section></div>
-<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-2a65f01e02c91311.js"></script></body></html>
+<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-ddfa80e11c08a925.js"></script></body></html>
