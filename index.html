@@ -31,6 +31,67 @@ body sub,body sup{font-size:85%;line-height:0;position:relative;vertical-align:b
 body sub{bottom:-.22em}
 body sup{top:-.38em}
 body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body svg tspan[baseline-shift="sup"]{font-size:85%}
+</style><style>/* Reviewed desktop, narrow-window and phone layout: keep complete structures visible. */
+.practice-page :is(.structure-toolbar,.sn2-tool-row,.tool-group,.editor-actions,.mode-picker,.topic-picker,.mechanism-topics){flex-wrap:wrap!important;max-width:100%;min-width:0!important;box-sizing:border-box}
+.practice-page :is(.tool-group,.sn2-tool-row){gap:6px!important}
+.practice-page .structure-toolbar{min-width:0!important;max-width:100%;box-sizing:border-box}
+.practice-page .tool-group button{flex-shrink:0}
+.practice-page .mode-picker{display:flex;overflow:visible;justify-content:center}
+.practice-page .mode-picker button{white-space:normal;min-width:0;max-width:100%}
+.practice-page :is(.reverse-option,.oxidation-option-molecules,#reverse-products,#reagent-target,.reverse-start){min-width:0;max-width:100%;box-sizing:border-box}
+.practice-page .reverse-option .oxidation-molecule-svg{max-width:100%!important;width:var(--molecule-width,auto)!important;height:auto!important;flex:0 1 auto!important}
+.practice-page .oxidation-option-molecules{overflow:visible!important}
+.practice-page #reverse-products.pair{flex-direction:column;gap:18px}
+.practice-page #reverse-products.pair>svg{width:auto!important;max-width:100%;height:auto;max-height:none}
+.practice-page .readable-product-stack{display:flex;flex-direction:column;align-items:center;gap:24px;max-width:100%;min-width:0}
+.practice-page .readable-product-stack svg{flex:0 0 auto;max-width:100%;height:auto}
+.practice-page .sn2-reaction-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;min-width:0!important;width:100%}
+.practice-page :is(.sn2-reaction-scroll,.product-reaction-scroll,.zh-scheme-scroll){overflow:visible;max-width:100%}
+.practice-page :is(.sn2-board,.zh-scheme){max-width:100%;height:auto}
+.practice-page .product-reaction-row{grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr)!important;min-width:0!important}
+.practice-page :is(.thermo-app,.thermo-game,.reaction-strip){min-width:0;max-width:100%;box-sizing:border-box}
+@media(max-width:1100px){
+ .practice-page .reverse-scheme:has(.readable-product-stack),.practice-page .reverse-scheme:has(#reverse-products.pair){grid-template-columns:minmax(0,1fr)!important}
+ .practice-page .reverse-scheme:has(.readable-product-stack) .reverse-arrow,.practice-page .reverse-scheme:has(#reverse-products.pair) .reverse-arrow{max-width:190px;margin:auto}
+}
+@media(max-width:650px){
+ .practice-page :is(.sn2-reaction-row,.product-reaction-row){grid-template-columns:minmax(0,1fr)!important;gap:20px}
+ .practice-page :is(.sn2-reaction-arrow,.product-reaction-arrow){transform:rotate(90deg);margin:8px auto}
+ .practice-page .sn2-product-placeholder{min-height:150px}
+ .practice-page :is(.structure-toolbar,.editor-actions){padding:8px}
+ .practice-page .sn2-tool-row{justify-content:flex-start!important}
+ .practice-page .sn2-tool-row .editor-actions{margin-left:0!important}
+ .practice-page .reverse-options{grid-template-columns:minmax(0,1fr)!important}
+ .practice-page .question-picker{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .question-picker select{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .game{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .top{flex-wrap:wrap;gap:8px}
+}
+.practice-page .zh-scheme{min-width:0!important;grid-template-columns:minmax(0,1fr) 120px repeat(2,minmax(0,1fr))}
+.practice-page .zh-products button{min-width:0;max-width:100%;width:100%}
+.practice-page .zh-connector svg{width:120px;max-width:100%}
+.practice-page .zh-diagram{width:100%;max-width:100%;height:auto}
+@media(max-width:650px){.practice-page .zh-scheme{grid-template-columns:minmax(0,1fr)!important;gap:24px}.practice-page .zh-connector svg{transform:rotate(90deg);margin:25px auto}.practice-page .zh-option{max-width:100%}}
+/* Keep paired products at the source drawing scale even on a wide screen. */
+.practice-page .reverse-scheme:has(#reverse-products.pair),.practice-page .reverse-scheme:has(.readable-product-stack){grid-template-columns:minmax(0,1fr)!important}
+.practice-page .reverse-scheme:has(#reverse-products.pair) .reverse-arrow,.practice-page .reverse-scheme:has(.readable-product-stack) .reverse-arrow{max-width:190px;margin:auto}
+.practice-page .molecule-reaction{max-width:100%;min-width:0;flex-wrap:wrap;justify-content:center;box-sizing:border-box}
+@media(max-width:650px){.practice-page .molecule-reaction{width:100%;gap:10px}.practice-page .molecule-reaction img{max-width:100%;height:auto}.practice-page .thermo-options{min-width:0;max-width:100%;box-sizing:border-box}}
+@media(max-width:650px){.practice-page .mode-picker button{flex:1 1 145px!important;overflow-wrap:anywhere}}
+.practice-page #reverse-editor .structure-editor{width:100%;min-width:0!important;max-width:100%;box-sizing:border-box}
+.practice-page #reverse-editor #p-board{width:100%!important;max-width:100%;box-sizing:border-box}
+/* Replacement entropy examples keep heteroatom labels readable at phone width. */
+.practice-page .molecule-reaction img[src*="recheck-"]{width:260px;flex-basis:260px;max-width:100%}
+
+.practice-page #reverse-products .oxidation-molecule-svg,.practice-page #reagent-target .oxidation-molecule-svg{max-width:100%!important;height:auto!important;flex:0 1 auto!important}
+
+/* Full scheme viewports must fit the card instead of clipping or requiring a hidden horizontal scroll. */
+.practice-page :is(.sn2-reaction-scroll,.sn2-reaction-row,#s-start,#prep-mechanism){max-width:100%!important;min-width:0!important;box-sizing:border-box}
+.practice-page .sn2-reaction-row{width:100%!important}
+.practice-page #s-start>#s-board,.practice-page #prep-mechanism>.prep-continuous-mechanism{max-width:100%!important;height:auto!important}
+.practice-page .sn2-reaction-scroll{overflow-x:visible!important}
+.hint-step-picker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.hint-step-picker select{max-width:100%;min-width:0;font:inherit;padding:6px}
 </style></head><body data-site-version="navy-strips-restored"><div id="orgo-soft-navy"><a class="skip" href="#topics">Skip to topics</a><div class="os-page os-squares"><header>Orgo 101</header><main><h1>Organic Chemistry</h1><nav id="topics" class="os-links" aria-label="Topics"><a class="topic-card" href="curly.html" aria-describedby="topic-preview-0"><span class="topic-name">Curly Arrow Introduction</span><span class="topic-preview" id="topic-preview-0" role="tooltip">Introduction · Resonance · Acid–Base Reactions</span></a>
 <a class="topic-card" href="naming.html" aria-describedby="topic-preview-1"><span class="topic-name">Compound Naming</span><span class="topic-preview" id="topic-preview-1" role="tooltip">Functional Groups · Alkane Naming · Alkyl Halide Naming · Alcohol Naming · Alkene Naming · Alkyne Naming</span></a>
 <a class="topic-card" href="newman.html" aria-describedby="topic-preview-2"><span class="topic-name">Newman Projection</span><span class="topic-preview" id="topic-preview-2" role="tooltip">Draw and Interpret Projections · Conformational Energy</span></a>
@@ -39,4 +100,4 @@ body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body
 <a class="topic-card" href="thermodynamics.html" aria-describedby="topic-preview-5"><span class="topic-name">Thermodynamics and Kinetics</span><span class="topic-preview" id="topic-preview-5" role="tooltip">Reaction Entropy · Reaction Diagrams · Kinetic and Thermodynamic Products</span></a>
 <a class="topic-card" href="mechanism.html" aria-describedby="topic-preview-6"><span class="topic-name">Mechanism 101</span><span class="topic-preview" id="topic-preview-6" role="tooltip">Nucleophiles and Electrophiles · Nucleophilic Addition · Loss of Leaving Group · Proton Transfer · Rearrangements · Predict the Products</span></a>
 <a class="topic-card" href="substitution-elimination.html" aria-describedby="topic-preview-7"><span class="topic-name">Substitution and Elimination</span><span class="topic-preview" id="topic-preview-7" role="tooltip">Identification · SN1 and SN2 · E1 and E2 · Mechanisms · Product Drawing · Predict the Reaction and Products</span></a>
-<a class="topic-card" href="alkene-additions.html" aria-describedby="topic-preview-8"><span class="topic-name">Alkene Additions</span><span class="topic-preview" id="topic-preview-8" role="tooltip">Hydrohalogenation · Acid-Catalysed Hydration · Oxymercuration–Demercuration &amp; Hydroboration–Oxidation · Hydrogenation, Halogenation &amp; Halohydrin Formation · Dihydroxylation &amp; Oxidative Cleavage</span></a><a class="topic-card" href="alkyne-chemistry.html" aria-describedby="topic-preview-alkyne"><span class="topic-name">Alkyne Chemistry</span><span class="topic-preview" id="topic-preview-alkyne" role="tooltip">Alkyne Synthesis · Hydrohalogenation · Alkyne Reduction · Alkyne Hydration &amp; Ozonolysis · Alkyne Halogenation · Alkyne Alkylation</span></a><a class="topic-card" href="radicals.html" aria-describedby="topic-preview-radicals"><span class="topic-name">Radicals</span><span class="topic-preview" id="topic-preview-radicals" role="tooltip">Radical Resonance · Homolytic Cleavage · Addition to a π Bond · Hydrogen Abstraction · Halogen Abstraction · Radical Elimination · Radical Coupling · Radical Bromination</span></a><a class="topic-card" href="alcohols.html" aria-describedby="topic-preview-alcohol"><span class="topic-name">Alcohols</span><span class="topic-preview" id="topic-preview-alcohol" role="tooltip">Alkoxide Formation · Preparation of Alcohols · Products · Reagents · Starting Materials · NaBH₄ &amp; LiAlH₄ Mechanisms</span></a><a class="topic-card" href="ethers.html" aria-describedby="topic-preview-ethers"><span class="topic-name">Ethers</span><span class="topic-preview" id="topic-preview-ethers" role="tooltip">Williamson Ether Synthesis · Alkoxymercuration–Demercuration · Products and Starting Materials</span></a><a class="topic-card" href="epoxides.html" aria-describedby="topic-preview-epoxides"><span class="topic-name">Epoxides</span><span class="topic-preview" id="topic-preview-epoxides" role="tooltip">Preparation of Epoxides · Reactions of Epoxides</span></a></nav></main><footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></div></div><script defer src="orgo-83aa1ee4953aaaa5.js"></script></body></html>
+<a class="topic-card" href="alkene-additions.html" aria-describedby="topic-preview-8"><span class="topic-name">Alkene Additions</span><span class="topic-preview" id="topic-preview-8" role="tooltip">Hydrohalogenation · Acid-Catalysed Hydration · Oxymercuration–Demercuration &amp; Hydroboration–Oxidation · Hydrogenation, Halogenation &amp; Halohydrin Formation · Dihydroxylation &amp; Oxidative Cleavage</span></a><a class="topic-card" href="alkyne-chemistry.html" aria-describedby="topic-preview-alkyne"><span class="topic-name">Alkyne Chemistry</span><span class="topic-preview" id="topic-preview-alkyne" role="tooltip">Alkyne Synthesis · Hydrohalogenation · Alkyne Reduction · Alkyne Hydration &amp; Ozonolysis · Alkyne Halogenation · Alkyne Alkylation</span></a><a class="topic-card" href="radicals.html" aria-describedby="topic-preview-radicals"><span class="topic-name">Radicals</span><span class="topic-preview" id="topic-preview-radicals" role="tooltip">Radical Resonance · Homolytic Cleavage · Addition to a π Bond · Hydrogen Abstraction · Halogen Abstraction · Radical Elimination · Radical Coupling · Radical Bromination</span></a><a class="topic-card" href="alcohols.html" aria-describedby="topic-preview-alcohol"><span class="topic-name">Alcohols</span><span class="topic-preview" id="topic-preview-alcohol" role="tooltip">Alkoxide Formation · Preparation of Alcohols · Products · Reagents · Starting Materials · NaBH₄ &amp; LiAlH₄ Mechanisms</span></a><a class="topic-card" href="ethers.html" aria-describedby="topic-preview-ethers"><span class="topic-name">Ethers</span><span class="topic-preview" id="topic-preview-ethers" role="tooltip">Williamson Ether Synthesis · Alkoxymercuration–Demercuration · Products and Starting Materials</span></a><a class="topic-card" href="epoxides.html" aria-describedby="topic-preview-epoxides"><span class="topic-name">Epoxides</span><span class="topic-preview" id="topic-preview-epoxides" role="tooltip">Preparation of Epoxides · Reactions of Epoxides</span></a></nav></main><footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></div></div><script defer src="orgo-a2c5687c3088ad0a.js"></script></body></html>

@@ -197,7 +197,68 @@ body sub,body sup{font-size:85%;line-height:0;position:relative;vertical-align:b
 body sub{bottom:-.22em}
 body sup{top:-.38em}
 body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body svg tspan[baseline-shift="sup"]{font-size:85%}
+</style><style>/* Reviewed desktop, narrow-window and phone layout: keep complete structures visible. */
+.practice-page :is(.structure-toolbar,.sn2-tool-row,.tool-group,.editor-actions,.mode-picker,.topic-picker,.mechanism-topics){flex-wrap:wrap!important;max-width:100%;min-width:0!important;box-sizing:border-box}
+.practice-page :is(.tool-group,.sn2-tool-row){gap:6px!important}
+.practice-page .structure-toolbar{min-width:0!important;max-width:100%;box-sizing:border-box}
+.practice-page .tool-group button{flex-shrink:0}
+.practice-page .mode-picker{display:flex;overflow:visible;justify-content:center}
+.practice-page .mode-picker button{white-space:normal;min-width:0;max-width:100%}
+.practice-page :is(.reverse-option,.oxidation-option-molecules,#reverse-products,#reagent-target,.reverse-start){min-width:0;max-width:100%;box-sizing:border-box}
+.practice-page .reverse-option .oxidation-molecule-svg{max-width:100%!important;width:var(--molecule-width,auto)!important;height:auto!important;flex:0 1 auto!important}
+.practice-page .oxidation-option-molecules{overflow:visible!important}
+.practice-page #reverse-products.pair{flex-direction:column;gap:18px}
+.practice-page #reverse-products.pair>svg{width:auto!important;max-width:100%;height:auto;max-height:none}
+.practice-page .readable-product-stack{display:flex;flex-direction:column;align-items:center;gap:24px;max-width:100%;min-width:0}
+.practice-page .readable-product-stack svg{flex:0 0 auto;max-width:100%;height:auto}
+.practice-page .sn2-reaction-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important;min-width:0!important;width:100%}
+.practice-page :is(.sn2-reaction-scroll,.product-reaction-scroll,.zh-scheme-scroll){overflow:visible;max-width:100%}
+.practice-page :is(.sn2-board,.zh-scheme){max-width:100%;height:auto}
+.practice-page .product-reaction-row{grid-template-columns:minmax(0,1fr) 58px minmax(0,1fr)!important;min-width:0!important}
+.practice-page :is(.thermo-app,.thermo-game,.reaction-strip){min-width:0;max-width:100%;box-sizing:border-box}
+@media(max-width:1100px){
+ .practice-page .reverse-scheme:has(.readable-product-stack),.practice-page .reverse-scheme:has(#reverse-products.pair){grid-template-columns:minmax(0,1fr)!important}
+ .practice-page .reverse-scheme:has(.readable-product-stack) .reverse-arrow,.practice-page .reverse-scheme:has(#reverse-products.pair) .reverse-arrow{max-width:190px;margin:auto}
+}
+@media(max-width:650px){
+ .practice-page :is(.sn2-reaction-row,.product-reaction-row){grid-template-columns:minmax(0,1fr)!important;gap:20px}
+ .practice-page :is(.sn2-reaction-arrow,.product-reaction-arrow){transform:rotate(90deg);margin:8px auto}
+ .practice-page .sn2-product-placeholder{min-height:150px}
+ .practice-page :is(.structure-toolbar,.editor-actions){padding:8px}
+ .practice-page .sn2-tool-row{justify-content:flex-start!important}
+ .practice-page .sn2-tool-row .editor-actions{margin-left:0!important}
+ .practice-page .reverse-options{grid-template-columns:minmax(0,1fr)!important}
+ .practice-page .question-picker{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .question-picker select{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .game{min-width:0;max-width:100%;box-sizing:border-box}
+ .practice-page .top{flex-wrap:wrap;gap:8px}
+}
+.practice-page .zh-scheme{min-width:0!important;grid-template-columns:minmax(0,1fr) 120px repeat(2,minmax(0,1fr))}
+.practice-page .zh-products button{min-width:0;max-width:100%;width:100%}
+.practice-page .zh-connector svg{width:120px;max-width:100%}
+.practice-page .zh-diagram{width:100%;max-width:100%;height:auto}
+@media(max-width:650px){.practice-page .zh-scheme{grid-template-columns:minmax(0,1fr)!important;gap:24px}.practice-page .zh-connector svg{transform:rotate(90deg);margin:25px auto}.practice-page .zh-option{max-width:100%}}
+/* Keep paired products at the source drawing scale even on a wide screen. */
+.practice-page .reverse-scheme:has(#reverse-products.pair),.practice-page .reverse-scheme:has(.readable-product-stack){grid-template-columns:minmax(0,1fr)!important}
+.practice-page .reverse-scheme:has(#reverse-products.pair) .reverse-arrow,.practice-page .reverse-scheme:has(.readable-product-stack) .reverse-arrow{max-width:190px;margin:auto}
+.practice-page .molecule-reaction{max-width:100%;min-width:0;flex-wrap:wrap;justify-content:center;box-sizing:border-box}
+@media(max-width:650px){.practice-page .molecule-reaction{width:100%;gap:10px}.practice-page .molecule-reaction img{max-width:100%;height:auto}.practice-page .thermo-options{min-width:0;max-width:100%;box-sizing:border-box}}
+@media(max-width:650px){.practice-page .mode-picker button{flex:1 1 145px!important;overflow-wrap:anywhere}}
+.practice-page #reverse-editor .structure-editor{width:100%;min-width:0!important;max-width:100%;box-sizing:border-box}
+.practice-page #reverse-editor #p-board{width:100%!important;max-width:100%;box-sizing:border-box}
+/* Replacement entropy examples keep heteroatom labels readable at phone width. */
+.practice-page .molecule-reaction img[src*="recheck-"]{width:260px;flex-basis:260px;max-width:100%}
+
+.practice-page #reverse-products .oxidation-molecule-svg,.practice-page #reagent-target .oxidation-molecule-svg{max-width:100%!important;height:auto!important;flex:0 1 auto!important}
+
+/* Full scheme viewports must fit the card instead of clipping or requiring a hidden horizontal scroll. */
+.practice-page :is(.sn2-reaction-scroll,.sn2-reaction-row,#s-start,#prep-mechanism){max-width:100%!important;min-width:0!important;box-sizing:border-box}
+.practice-page .sn2-reaction-row{width:100%!important}
+.practice-page #s-start>#s-board,.practice-page #prep-mechanism>.prep-continuous-mechanism{max-width:100%!important;height:auto!important}
+.practice-page .sn2-reaction-scroll{overflow-x:visible!important}
+.hint-step-picker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.hint-step-picker select{max-width:100%;min-width:0;font:inherit;padding:6px}
 </style></head><body class="practice-page zh-page"><a class="skip-link" href="#main-content">Skip to questions</a><main id="main-content">
 <header><a class="brand" href="index.html?v=301">Orgo 101</a><nav class="site-nav"><a href="curly.html?v=301">Curly Arrow</a><a href="naming.html?v=321">Compound Naming</a><a href="newman.html?v=301">Newman Projection</a><a href="chair.html?v=301">Chair Conformation</a><a href="chirality-practice.html?v=301">Stereochemistry</a><a href="thermodynamics.html?v=301">Thermodynamics and Kinetics</a><a href="mechanism.html?v=301">Mechanism 101</a><a href="substitution-elimination.html?v=354" class="active">Substitution and Elimination</a><a href="alkene-additions.html?v=332">Alkene Additions</a><a href="alkyne-chemistry.html">Alkyne Chemistry</a><a href="radicals.html">Radicals</a><a href="alcohols.html">Alcohols</a><a href="ethers.html">Ethers</a><a href="epoxides.html">Epoxides</a></nav></header>
 <div class="heading"><h1>Zaitsev or Hofmann</h1></div><p class="substitution-back"><a href="substitution-elimination.html?v=354">← All substitution and elimination question sets</a></p><nav class="mechanism-topics" aria-label="Elimination Reactions question sets"><a href="e2.html?v=355">E2 Reactions</a><a href="e1.html?v=355">E1 Reactions</a><a href="alkene-stability.html?v=355">Alkene Stability</a><a href="zaitsev-hofmann.html?v=355" aria-current="page">Zaitsev or Hofmann</a><a href="e2-orientation.html?v=355">Reorient for E2</a></nav>
-<div class="zh-app"><label class="question-picker" for="zh-question">Choose a Question<select id="zh-question"></select></label><section class="game"><div class="top"><span id="zh-count"></span><span id="zh-score"></span></div><div class="track"><div id="zh-progress"></div></div><h2 id="zh-title"></h2><p class="zh-help">Select the alkene expected to be the major elimination product with this base, then check your answer.</p><div class="zh-scheme-scroll"><div class="zh-scheme zh-products" role="group" aria-label="Choose the major elimination product"><div id="zh-source"></div><div id="zh-connector" class="zh-connector"><span id="zh-base"></span><svg id="zh-reaction-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 36" role="img" aria-label="Elimination reaction"><path d="M8 18H172 M162 11L172 18L162 25" fill="none" stroke="#172532" stroke-width="2.2"/></svg><span class="zh-heat">heat</span></div><div class="zh-option"><div id="zh-Zaitsev-diagram"></div><button id="zh-Zaitsev" aria-pressed="false">Zaitsev product</button></div><div class="zh-option"><div id="zh-Hofmann-diagram"></div><button id="zh-Hofmann" aria-pressed="false">Hofmann product</button></div></div></div><div id="zh-feedback" role="status" aria-live="polite"></div><div class="bottom naming-bottom"><button id="zh-prev">Previous</button><button id="zh-hint">Hint</button><button id="zh-check" class="primary">Check Answer</button><button id="zh-next">Next</button></div></section></div><footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-1c19ed1988ca3fd6.js"></script></body></html>
+<div class="zh-app"><label class="question-picker" for="zh-question">Choose a Question<select id="zh-question"></select></label><section class="game"><div class="top"><span id="zh-count"></span><span id="zh-score"></span></div><div class="track"><div id="zh-progress"></div></div><h2 id="zh-title"></h2><p class="zh-help">Select the alkene expected to be the major elimination product with this base, then check your answer.</p><div class="zh-scheme-scroll"><div class="zh-scheme zh-products" role="group" aria-label="Choose the major elimination product"><div id="zh-source"></div><div id="zh-connector" class="zh-connector"><span id="zh-base"></span><svg id="zh-reaction-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 36" role="img" aria-label="Elimination reaction"><path d="M8 18H172 M162 11L172 18L162 25" fill="none" stroke="#172532" stroke-width="2.2"/></svg><span class="zh-heat">heat</span></div><div class="zh-option"><div id="zh-Zaitsev-diagram"></div><button id="zh-Zaitsev" aria-pressed="false">Zaitsev product</button></div><div class="zh-option"><div id="zh-Hofmann-diagram"></div><button id="zh-Hofmann" aria-pressed="false">Hofmann product</button></div></div></div><div id="zh-feedback" role="status" aria-live="polite"></div><div class="bottom naming-bottom"><button id="zh-prev">Previous</button><button id="zh-hint">Hint</button><button id="zh-check" class="primary">Check Answer</button><button id="zh-next">Next</button></div></section></div><footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-89c4295978937b27.js"></script></body></html>
