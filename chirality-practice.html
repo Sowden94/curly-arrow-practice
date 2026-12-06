@@ -210,6 +210,12 @@ body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body
 .practice-page .sn2-reaction-scroll{overflow-x:visible!important}
 .hint-step-picker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px}
 .hint-step-picker select{max-width:100%;min-width:0;font:inherit;padding:6px}
+
+/* Small-screen complete drawings; retain each SVG viewBox for pointer mapping. */
+@media(max-width:650px){
+.practice-page :is(.addition-canvas,.reaction-type-scheme,#halo-structure svg,.energy-diagram,.product-overlay){min-width:0!important;max-width:100%!important;width:100%!important;height:auto!important}
+.practice-page :is(#a-drawing,.reaction-type-scroll,#halo-structure,#th-content){min-width:0;max-width:100%;box-sizing:border-box}
+}
 </style></head><body class="practice-page"><a class="skip-link" href="#main-content">Skip to questions</a><main id="main-content">
 <header><a class="brand" href="index.html?v=301">Orgo 101</a><nav class="site-nav"><a href="curly.html?v=301">Curly Arrow</a><a href="naming.html?v=321">Compound Naming</a><a href="newman.html?v=301">Newman Projection</a><a href="chair.html?v=301">Chair Conformation</a><a class="active" href="chirality-practice.html?v=301">Stereochemistry</a><a href="thermodynamics.html?v=301">Thermodynamics and Kinetics</a><a href="mechanism.html?v=301">Mechanism 101</a><a href="substitution-elimination.html?v=354">Substitution and Elimination</a><a href="alkene-additions.html?v=332">Alkene Additions</a><a href="alkyne-chemistry.html">Alkyne Chemistry</a><a href="radicals.html">Radicals</a><a href="alcohols.html">Alcohols</a><a href="ethers.html">Ethers</a><a href="epoxides.html">Epoxides</a></nav></header>
 <div class="heading naming-heading"><h1>Stereochemistry</h1><p>Identify chiral molecules, assign configurations, and compare stereoisomers.</p></div>
@@ -223,4 +229,4 @@ body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body
 <div class="chirality-options" id="chirality-options" role="group" aria-label="Answer choices"></div>
 <div id="chiral-feedback" role="status" aria-live="polite">Choose an answer, then select Check answer.</div>
 <div class="bottom naming-bottom"><button id="chiral-previous">Previous</button><button id="chiral-hint">Hint</button><button class="primary" id="chiral-check">Check Answer</button><button id="chiral-next">Next</button></div></section></div>
-<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-209efb42fb6426f1.js"></script></body></html>
+<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-f329cfe94b4949ff.js"></script></body></html>

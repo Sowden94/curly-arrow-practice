@@ -210,6 +210,12 @@ body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body
 .practice-page .sn2-reaction-scroll{overflow-x:visible!important}
 .hint-step-picker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px}
 .hint-step-picker select{max-width:100%;min-width:0;font:inherit;padding:6px}
+
+/* Small-screen complete drawings; retain each SVG viewBox for pointer mapping. */
+@media(max-width:650px){
+.practice-page :is(.addition-canvas,.reaction-type-scheme,#halo-structure svg,.energy-diagram,.product-overlay){min-width:0!important;max-width:100%!important;width:100%!important;height:auto!important}
+.practice-page :is(#a-drawing,.reaction-type-scroll,#halo-structure,#th-content){min-width:0;max-width:100%;box-sizing:border-box}
+}
 </style></head><body class="practice-page"><a class="skip-link" href="#main-content">Skip to questions</a><main id="main-content">
 <header><a class="brand" href="index.html?v=301">Orgo 101</a><nav class="site-nav"><a class="active" href="curly.html?v=301">Curly Arrow</a><a href="naming.html?v=321">Compound Naming</a><a href="newman.html?v=301">Newman Projection</a><a href="chair.html?v=301">Chair Conformation</a><a href="chirality-practice.html?v=301">Stereochemistry</a><a href="thermodynamics.html?v=301">Thermodynamics and Kinetics</a><a href="mechanism.html?v=301">Mechanism 101</a><a href="substitution-elimination.html?v=354">Substitution and Elimination</a><a href="alkene-additions.html?v=332">Alkene Additions</a><a href="alkyne-chemistry.html">Alkyne Chemistry</a><a href="radicals.html">Radicals</a><a href="alcohols.html">Alcohols</a><a href="ethers.html">Ethers</a><a href="epoxides.html">Epoxides</a></nav></header>
 <div class="heading"><h1>Curly Arrow</h1><p>Choose a topic and difficulty, then draw the complete set of arrows.</p></div>
@@ -220,4 +226,4 @@ body svg tspan[baseline-shift="sub"],body svg tspan[baseline-shift="super"],body
 <div id="intro-options" class="intro-options" hidden></div><div class="reaction-grid" id="reaction-grid"><div class="reaction-labels"><h3 id="left-label"></h3><h3 id="right-label"></h3></div><div id="drawing"></div><div id="relation" hidden></div><div id="product-drawing" hidden></div><div class="reaction-roles"><div class="roles" id="reactant-roles"></div><div class="roles" id="product-roles"></div></div></div>
 <div class="instruction" id="instruction"></div><p class="keyboard-help" id="keyboard-help">Select a pair, then drag its arrowhead or tap its destination. Keyboard: Tab and Enter; Esc clears a selection.</p><div id="feedback" role="status" aria-live="polite"></div>
 <div class="bottom"><button id="previous">Previous</button><button id="hint">Hint</button><button id="undo">Undo Arrow</button><button id="clear">Clear Arrows</button><button class="primary" id="check">Check Arrows</button><button id="next">Next</button></div></section>
-<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-db5f81b09b2e8d39.js"></script></body></html>
+<footer>© 2026 M. J. Sowden. Orgo 101. All rights reserved.</footer></main><script defer src="orgo-ce539f6328a194de.js"></script></body></html>
